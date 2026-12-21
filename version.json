@@ -1,5 +1,5 @@
 {
-  "version": "1.0.63",
-  "releaseNotes": "Pembaruan EICalTrack v1.0.63.",
-  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.62/app-release-signed.apk"
+  "version": "1.0.65",
+  "releaseNotes": "Refactor build-apk.yml for versioning and URL changes  Updated APK build workflow to standardize APP_VERSION and improve download URL format. ",
+  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.65/app-release-signed.apk"
 }
