@@ -1,5 +1,5 @@
 {
-  "version": "1.0.80",
-  "releaseNotes": "Sync clean www, Capacitor config, and @capacitor/browser  ",
-  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.80/app-release-signed.apk"
+  "version": "1.0.81",
+  "releaseNotes": "Perbaikan WebView cleartext traffic dan tombol update  ",
+  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.81/app-release-signed.apk"
 }
