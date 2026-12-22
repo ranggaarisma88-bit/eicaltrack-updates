@@ -1,5 +1,5 @@
 {
-  "version": "1.0.81",
-  "releaseNotes": "Perbaikan WebView cleartext traffic dan tombol update  ",
-  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.81/app-release-signed.apk"
+  "version": "1.0.82",
+  "releaseNotes": "Fix viewer mode settings visibility  ",
+  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.82/app-release-signed.apk"
 }
