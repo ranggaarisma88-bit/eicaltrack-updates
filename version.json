@@ -1,5 +1,5 @@
 {
-  "version": "1.0.112",
-  "releaseNotes": "Remove inert lock on mainApp and modals so Settings button opens smoothly  ",
-  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.112/app-release-signed.apk"
+  "version": "1.0.113",
+  "releaseNotes": "Force display fingerprint button next to SIGN IN when biometric is enabled  ",
+  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.113/app-release-signed.apk"
 }
