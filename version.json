@@ -1,5 +1,5 @@
 {
-  "version": "1.0.114",
-  "releaseNotes": "Call setSession(role) and set mainApp display block on biometric unlock to prevent blank screen  ",
-  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.114/app-release-signed.apk"
+  "version": "1.0.115",
+  "releaseNotes": "Sync Android APK versionName with GitHub Actions run_number  ",
+  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.115/app-release-signed.apk"
 }
