@@ -1,5 +1,5 @@
 {
-  "version": "1.0.119",
-  "releaseNotes": "Add clean day, date, month, year bar to Dashboard without icon  ",
-  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.119/app-release-signed.apk"
+  "version": "1.0.120",
+  "releaseNotes": "Remove live clock and tighten date bar spacing in Dashboard  ",
+  "downloadUrl": "https://github.com/ranggaarisma88-bit/eicaltrack-updates/releases/download/v1.0.120/app-release-signed.apk"
 }
